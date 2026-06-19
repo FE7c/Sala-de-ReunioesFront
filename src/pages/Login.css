@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f2f4f7; /* branco acinzentado */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 🧱 CENTRALIZA */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🧾 CARD */
+.login-form {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 320px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+}
+
+/* 🧠 TÍTULO */
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+/* 🧾 INPUTS */
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #333;
+
+  outline: none;
+  transition: 0.3s;
+}
+
+/* ✨ FOCUS */
+.login-form input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+/* 🔘 BOTÃO */
+.login-form button {
+  width: 100%;
+  padding: 10px;
+
+  background: linear-gradient(90deg, #4caf50, #2e7d32);
+  border: none;
+  border-radius: 6px;
+
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* 🔥 HOVER */
+.login-form button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+}
